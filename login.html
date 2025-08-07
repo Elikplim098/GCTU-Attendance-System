@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Login - GCTU Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .login-portals {
+            display: flex;
+            justify-content: center;
+            gap: 2em;
+            margin: 3em 0;
+            flex-wrap: wrap;
+        }
+        .login-form {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 2px 16px rgba(44,62,80,0.08);
+            padding: 2em 1.5em 1.5em 1.5em;
+            width: 320px;
+            text-align: center;
+        }
+        .login-form h2 { margin-bottom: 1em; }
+        .login-form label { display: block; margin-bottom: 0.5em; text-align: left; }
+        .login-form input { width: 100%; padding: 0.7em; margin-bottom: 1em; border-radius: 6px; border: 1px solid #ccc; }
+        .login-form button { width: 100%; padding: 0.7em; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+        .student-btn { background: #6c63ff; color: #fff; }
+        .lecturer-btn { background: #27ae60; color: #fff; }
+        .examiner-btn { background: #a259e6; color: #fff; }
+        @media (max-width: 1100px) {
+            .login-portals { flex-direction: column; align-items: center; }
+            .login-form { width: 90%; margin-bottom: 2em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="../logo.png" alt="GCTU Logo" class="logo">
+        <div>
+            <h1>Ghana Communication Technology University</h1>
+            <h2>Smart Attendance System</h2>
+        </div>
+    </div>
+    <div class="login-portals">
+        <form class="login-form" action="#" method="post">
+            <h2>Student Login</h2>
+            <label for="studentId">Student ID</label>
+            <input type="text" id="studentId" name="studentId" required>
+            <label for="studentPassword">Password</label>
+            <input type="password" id="studentPassword" name="studentPassword" required>
+            <button type="submit" class="student-btn">Login</button>
+        </form>
+        <form class="login-form" action="#" method="post">
+            <h2>Lecturer Login</h2>
+            <label for="lecturerId">Lecturer ID</label>
+            <input type="text" id="lecturerId" name="lecturerId" required>
+            <label for="lecturerPassword">Password</label>
+            <input type="password" id="lecturerPassword" name="lecturerPassword" required>
+            <button type="submit" class="lecturer-btn">Login</button>
+        </form>
+        <form class="login-form" action="#" method="post">
+            <h2>Examiner Login</h2>
+            <label for="examinerId">Examiner ID</label>
+            <input type="text" id="examinerId" name="examinerId" required>
+            <label for="examinerPassword">Password</label>
+            <input type="password" id="examinerPassword" name="examinerPassword" required>
+            <button type="submit" class="examiner-btn">Login</button>
+        </form>
+    </div>
+</body>
+</html>

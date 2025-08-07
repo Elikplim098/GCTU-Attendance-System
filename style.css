@@ -1,0 +1,113 @@
+body {
+    background: url('../gctu bg1.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.header {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    padding: 2em 2em 0 2em;
+}
+.logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #e0e0e0;
+}
+.header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    color: #222;
+}
+.header h2 {
+    margin: 0.2em 0 0 0;
+    font-size: 1.2em;
+    color: #6c63ff;
+}
+.subtitle, .features {
+    text-align: center;
+    font-size: 1.1em;
+    margin-top: 1em;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    background-color: rgba(0,0,0,0.5);
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.features {
+    color: #fff;
+    margin-bottom: 2em;
+    font-size: 1em;
+}
+
+.header h1, .header h2 {
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+.portals {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    margin: 2em 0;
+    flex-wrap: wrap;
+}
+.portal {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(44,62,80,0.08);
+    padding: 2em 1.5em 1.5em 1.5em;
+    width: 320px;
+    text-align: center;
+    transition: box-shadow 0.2s;
+}
+.portal:hover {
+    box-shadow: 0 4px 24px rgba(44,62,80,0.16);
+}
+.icon {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+.portal h3 {
+    margin: 0.5em 0 0.2em 0;
+    color: #222;
+}
+.portal p {
+    color: #444;
+    font-size: 1em;
+    margin: 0.2em 0 0.8em 0;
+}
+.portal ul {
+    text-align: left;
+    margin: 0 0 1em 0;
+    padding-left: 1.2em;
+    color: #555;
+    font-size: 0.98em;
+}
+.login-btn {
+    display: inline-block;
+    padding: 0.7em 2em;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+    margin-top: 0.5em;
+    font-size: 1em;
+    transition: background 0.2s;
+}
+.login-btn.student { background: #6c63ff; }
+.login-btn.lecturer { background: #27ae60; }
+.login-btn.examiner { background: #a259e6; }
+.login-btn:hover { filter: brightness(0.95); }
+@media (max-width: 1100px) {
+    .portals { flex-direction: column; align-items: center; }
+    .portal { width: 90%; margin-bottom: 2em; }
+}
